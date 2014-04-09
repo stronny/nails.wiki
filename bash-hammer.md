@@ -6,4 +6,4 @@
 - if exists and ends with a colon, is concatenated with the default value
 
 ## `${__NAILS_CURRENT}`
-- is automatically set to relevant `nail` name if `$1` is inside `${__NAILS_PATH}`
+- name and path are automatically set if `$1` is inside `${__NAILS_PATH}`
