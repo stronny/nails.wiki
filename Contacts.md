@@ -1,0 +1,1 @@
+Besides all the github social facilities there is a `#bashnails` channel on freenode.
