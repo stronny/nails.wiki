@@ -11,6 +11,6 @@ Functions should not generally print to `STDERR`. If an error is encountered fun
 
 Return statuses
 ---------------
-`= 0` - Success or `true`
-`= 1` - Failure or `false`
-`> 1` - Error
+- `= 0` - Success or `true`
+- `= 1` - Failure or `false`
+- `> 1` - Error
