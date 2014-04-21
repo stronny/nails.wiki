@@ -45,4 +45,4 @@ Sugar
 -----
 - when you need a string to enumerate something (a `case` case, an array key etc.) consider prefixing it with a colon
 - consider naming boolean functions with a trailing question mark: `Example.dry_run?`
-- consider naming impure functions, i.e. those that has side-effects with a trailing bang: `Example.clear_env!`
+- consider naming impure functions, i.e. those that has side-effects with a trailing bang: `Example.clear_env!` (setting `__ERROR` is not considered a side-effect)
