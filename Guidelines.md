@@ -3,7 +3,7 @@ How to do things right
 
 Assumptions
 -----------
-For the sake of this document let's assume that the nail's _name_ is **Example**.
+For the sake of this document let's assume that the nail's `_name_` is `Example`.
 
 Namespace
 ---------
@@ -44,3 +44,5 @@ VERBOSE=true Example.mutate_state :done
 Sugar
 -----
 - when you need a string to enumerate something (a `case` case, an array key etc.) consider prefixing it with a colon
+- consider naming boolean functions with a trailing question mark: `Example.dry_run?`
+- consider naming impure functions, i.e. those that has side-effects with a trailing bang: `Example.clear_env!`
