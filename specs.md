@@ -26,10 +26,10 @@ Should contain the description of the nail. The first line should contain the sh
 
 files
 -----
-Should list all the files in the nail one per line.
+Should list all the files in the nail one per line, except these `spec` files.
 
-binaries
---------
+executables
+-----------
 Should list executable files inside the `bin/` directory one per line. These files will be symlinked into your PATH upon the nail installation.
 
 tests
