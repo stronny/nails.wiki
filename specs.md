@@ -47,9 +47,13 @@ dependencies
 
 __NAILS_SPECS
 =============
-`__NAILS_SPECS` is a special hash that holds some information about encountered nails:
+`__NAILS_SPECS` is a special global hash that holds some information about encountered nails:
 * entries like `[example:version]}` will hold the versions of the nails
 * entries like `[example:path]` will hold the directory paths of the nails
-* `[:name]` will hold the name of the current nail
-* `[:path]` will hold the directory path of the current nail
-* `[:version]}` will hold the version of the current nail
+
+__NAILS_CURRENT
+===============
+`__NAILS_SPECS` is a special local hash that holds some information about the current nail:
+* `[:name]` will hold the name
+* `[:path]` will hold the directory path
+* `[:version]}` will hold the version
