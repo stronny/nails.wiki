@@ -12,3 +12,4 @@ Ideas to think about
 - call and `unset -f` `$nail.init` after sourcing `$nail`
 - import with scope (aliases?)
 - automodules with `objection`
+- should we use `make` and makefile generation
