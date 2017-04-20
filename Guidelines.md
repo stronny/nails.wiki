@@ -9,7 +9,7 @@ Namespace
 ---------
 ```bash
 # prefix all your global variables with two underscores and upcased _name_
-declare -gr __EXAMPLE_VERSION='0.0.0-dev'
+declare -gr __EXAMPLE_VERSION='0.0.0~dev'
 # prefix all your functions with a capitalized _name_
 function Example.print_version {
     echo "${__EXAMPLE_VERSION}"
@@ -26,7 +26,7 @@ function Example::Program.run {
 
 Options and arguments
 ---------------------
-- `bash` itself makes almost no use of GNU long options and its `getopts` builtin does not support those; it's recommended to go with this old-school flow and limit options to [a-zA-Z]
+- `bash` itself makes almost no use of GNU long options and its `getopts` builtin does not support those; it's recommended to go with this old-school flow and limit options to a single character
 - programs should use command-line options and should not generally rely on environment
 - functions on the other hand should NOT take options and instead should make use of positional arguments and environment variables
 ```bash
