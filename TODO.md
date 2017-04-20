@@ -13,3 +13,4 @@ Ideas to think about
 - import with scope (aliases?)
 - automodules with `objection`
 - should we use `make` and makefile generation
+- automated packaging for debian and arch?
