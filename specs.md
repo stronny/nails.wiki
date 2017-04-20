@@ -56,4 +56,4 @@ __NAILS_CURRENT
 `__NAILS_CURRENT` is a special local hash that holds some information about the current nail:
 * `[:name]` will hold the name
 * `[:path]` will hold the directory path
-* `[:version]}` will hold the version
+* `[:version]` will hold the version
