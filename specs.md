@@ -48,7 +48,7 @@ dependencies
 __NAILS_SPECS
 =============
 `__NAILS_SPECS` is a special global hash that holds some information about encountered nails:
-* entries like `[example:version]}` will hold the versions of the nails
+* entries like `[example:version]` will hold the versions of the nails
 * entries like `[example:path]` will hold the directory paths of the nails
 
 __NAILS_CURRENT
