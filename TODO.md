@@ -9,6 +9,7 @@ High priority
 
 Ideas to think about
 --------------------
+- wildcards in require?
 - call and `unset -f` `$nail.init` after sourcing `$nail`
 - import with scope (aliases?)
 - automodules with `objection`
